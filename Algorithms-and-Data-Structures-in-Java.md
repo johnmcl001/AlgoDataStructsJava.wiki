@@ -1,4 +1,3 @@
-Welcome to the AlgoDataStructsJava wiki!
 # DataStructsJava
 
 ## Table Of Contents
