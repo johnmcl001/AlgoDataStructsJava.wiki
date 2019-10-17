@@ -1,9 +1,9 @@
-# DataStructsJava
+# Algorithms and Data Structures in Java
 
 ## Table Of Contents
 
 * [ ] Arrays
-* [x] Singly Linked Lists
+* [x] [Singly Linked Lists](https://github.com/johnmcl001/AlgoDataStructsJava/wiki/SinglyLinkedLists)
 * [x] Circularly Linked Lists
 * [x] Doubly Linked Lists
 * [ ] Stacks
